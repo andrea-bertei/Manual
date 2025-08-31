@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project Name="SampleProject" Version="3.5.17.0">
+  <ProjectInformation>
+    <Name>SampleProject</Name>
+    <Version>1.0.0</Version>
+    <Author>Test User</Author>
+    <Description>Progetto di esempio per testare il convertitore Codesys</Description>
+  </ProjectInformation>
+  
+  <Libraries>
+    <Library Name="Standard" Version="3.5.17.0"/>
+    <Library Name="Util" Version="3.5.17.0"/>
+  </Libraries>
+  
+  <GlobalVars>
+    <Variable Name="gvCounter" Address="%MW0">
+      <Type>
+        <INT/>
+      </Type>
+      <InitialValue>0</InitialValue>
+      <Comment>Contatore globale</Comment>
+    </Variable>
+  </GlobalVars>
+  
+  <POUs>
+    <POU Name="MAIN" PouType="Program" Language="ST">
+      <Comment>Programma principale del sistema</Comment>
+      <Interface>
+        <LocalVars>
+          <Variable Name="localCounter">
+            <Type>
+              <INT/>
+            </Type>
+            <InitialValue>0</InitialValue>
+          </Variable>
+        </LocalVars>
+      </Interface>
+      <Implementation>
+        <ST>
+// Programma principale
+localCounter := localCounter + 1;
+        </ST>
+      </Implementation>
+    </POU>
+  </POUs>
+  
+  <Configurations>
+    <Configuration Name="Device">
+      <IOConfiguration>
+        <Device Name="LocalIO" Type="EtherCAT_Master" Address="0.0.0.0">
+          <Comment>Modulo I/O locale</Comment>
+        </Device>
+      </IOConfiguration>
+    </Configuration>
+  </Configurations>
+</Project> 

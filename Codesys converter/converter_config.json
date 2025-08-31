@@ -1,0 +1,27 @@
+{
+  "conversion_options": {
+    "parse_pous": true,
+    "parse_configurations": true,
+    "parse_global_variables": true,
+    "parse_libraries": true,
+    "parse_metadata": true,
+    "export_pous": true,
+    "export_configurations": true,
+    "export_global_variables": true,
+    "export_libraries": true,
+    "export_metadata": true,
+    "format_output": true,
+    "pou_types_filter": [
+      "Program",
+      "Function",
+      "Method",
+      "Property",
+      "Action"
+    ],
+    "pou_names_filter": [],
+    "output_directory": "D:\\Download\\xml_export",
+    "output_filename": "Unknown",
+    "separate_files": true
+  },
+  "saved_at": "2025-08-31T23:15:54.041105"
+}

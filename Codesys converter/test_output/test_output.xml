@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodesysProject xmlns="http://www.3s-software.com/plcopenxml/codesys" Name="SampleProject" Version="3.5.17.0" TargetSystem="Generic" ExportedAt="2025-08-31T15:24:35.899467">
+  <ProjectInformation>
+    <Name>SampleProject</Name>
+    <Version>3.5.17.0</Version>
+    <TargetSystem>Generic</TargetSystem>
+    <Metadata>
+      <Item Key="Name">SampleProject</Item>
+      <Item Key="Version">3.5.17.0</Item>
+    </Metadata>
+  </ProjectInformation>
+</CodesysProject>
